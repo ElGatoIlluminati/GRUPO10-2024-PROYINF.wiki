@@ -9,3 +9,7 @@ Actores Externos:
 * Profesionales de servicios del Ministerio de Agricultura: Organizaciones estatales que utilizan la plataforma.
 * Ministerio de Agricultura: Quienes hacen el requerimiento inicial.
 * Proveedores de información: Fuentes de información de utilidad, en relación a cada requerimiento.
+
+***
+Diagrama de contexto:
+[enlace](https://github.com/ElGatoIlluminati/GRUPO10-2024-PROYINF/blob/main/Diagrama%20de%20contexto.png)
