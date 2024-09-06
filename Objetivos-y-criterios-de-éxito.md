@@ -2,6 +2,8 @@ Objetivos:
 * Agilizar el proceso de generación de boletines, tanto para usuarios como para el cliente.
 * Generación de boletines con información de calidad para los usuarios finales (Públicos y profesionales del Minagri)
 
+***
+
 Criterios de éxito:
 * Reducción del tiempo utilizado para la generación de boletines (Menor a 3 meses).
 * Grado de satisfacción del cliente: En relación a los requerimientos funcionales solicitados.
