@@ -11,5 +11,5 @@ Actores Externos:
 * Proveedores de información: Fuentes de información de utilidad, en relación a cada requerimiento.
 
 ***
-Diagrama de contexto:
-[enlace](https://github.com/ElGatoIlluminati/GRUPO10-2024-PROYINF/blob/main/Diagrama%20de%20contexto.png)
+
+* [Diagrama de contexto](https://github.com/ElGatoIlluminati/GRUPO10-2024-PROYINF/blob/main/Diagrama%20de%20contexto.png)
