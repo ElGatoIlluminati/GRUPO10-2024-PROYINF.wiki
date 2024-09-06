@@ -1,1 +1,8 @@
-Estos son los objetivos y los criterios para que nuestro proyecto sea un éxito 🤑
+Objetivos:
+* Agilizar el proceso de generación de boletines, tanto para usuarios como para el cliente.
+* Generación de boletines con información de calidad para los usuarios finales (Públicos y profesionales del Minagri)
+
+Criterios de éxito:
+* Reducción del tiempo utilizado para la generación de boletines (Menor a 3 meses).
+* Grado de satisfacción del cliente: En relación a los requerimientos funcionales solicitados.
+* Grado de satisfacción de los usuarios: En relación a qué tan práctica es la información presente en los boletines.
