@@ -1,6 +1,6 @@
 ## Objetivos:
 * Agilizar el proceso de generación de boletines, tanto para usuarios como para el cliente.
-* Generación de boletines con información de calidad para los usuarios finales (Públicos y profesionales del Minagri).
+* Generación de boletines con información de calidad para los usuarios finales (Públicos y Profesionales del Minagri).
 
 ***
 
