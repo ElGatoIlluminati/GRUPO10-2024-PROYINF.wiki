@@ -1,1 +1,1 @@
-aquí va la evidencia del proyecto base
+Evidencia (documentada en la Wiki en la sección "Evidencia proyecto base") que han levantado el proyecto base; en caso de tener dificultades o impedimentos se debe documentar la evidencia de los problemas presentados por el equipo para poder realizar esta tarea.
