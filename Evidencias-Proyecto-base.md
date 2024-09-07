@@ -1,4 +1,4 @@
-## Entendimiento del requerimiento funcional del cliente
+## Entendimiento del proceso de generación de los boletines.
 
 * El Ministerio de Agricultura envía un requerimiento (tema) a la Administración de FIA, estos últimos se encargan de acotar el tema, según su criterio y el de los colaboradores (UDT, U31 y UPP).
 
