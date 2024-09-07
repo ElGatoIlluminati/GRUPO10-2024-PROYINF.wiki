@@ -6,5 +6,5 @@
 
 ## Criterios de éxito:
 * Reducción del tiempo utilizado para la generación de boletines, en comparación al tiempo actual (3 meses).
-* Grado de satisfacción del cliente: En relación a los requerimientos funcionales solicitados.
+* Grado de satisfacción del cliente: En relación a los requerimientos funcionales solicitados (Facilidad de uso, Tiempo de respuesta, etc).
 * Grado de satisfacción de los usuarios: En relación a qué tan práctica es la información presente en los boletines.
