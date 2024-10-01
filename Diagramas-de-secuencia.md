@@ -8,6 +8,6 @@ Se presentan los diagramas de secuencia correspondientes a cada Historia de Usua
 
 ![Diagrama de Secuencia HU002](https://github.com/ElGatoIlluminati/GRUPO10-2024-PROYINF/blob/main/diagrama_de_secuencia_HU002.png)
 
-## HU001: Descarga de Archivos
+## HU003: Inicio de sesión de administrador
 
 ![Diagrama de Secuencia HU003](https://github.com/ElGatoIlluminati/GRUPO10-2024-PROYINF/blob/main/diagrama_de_secuencia_HU003.png)
