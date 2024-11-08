@@ -6,15 +6,26 @@ La API será utilizada para la creación de los boletines.
 ## Endpoint 1:
 
 - **URI**: (ubicación de donde tendremos la api)
-- **Métodos**: (Qué funciones utilizará para hacer lo que tiene que hacer)
-- **Descripción**: (Qué es lo que hace esta función de nuestra api)
+- **Métodos**: POST
+- **Descripción**: Este endpoint permite generar documentos (en formato PDF o Word) a partir de una plantilla que contiene etiquetas de marcador de posición. Los datos dinámicos proporcionados en formato JSON reemplazarán las etiquetas en la plantilla, generando un documento final.
 
 ### Parámetros de Entrada
 | Parámetro |  Tipo  | Obligatorio | Descripción               |
 |-----------|--------|-------------|---------------------------|
+| Template  | String |Sí           |La ubicación del archivo de la plantilla, que puede ser un ID o una URL. El archivo debe ser de tipo Word (docx) u otro formato compatible.|
+| Data      | Object |Sí           |Objeto JSON que contiene los datos dinámicos que se insertarán en la plantilla. El objeto debe coincidir con los tags definidos en la plantilla.|
+| Locale    | String |No           |Idioma en el que se desea la creación del documento.|
+| FileFormat| String |No           |Formato en el que se desea que se genere el archivo, puede ser docx o pdf.|
 
-### Respuesta (que es lo que retorna?)
-- **Código 200**: Éxito. Devuelve lo que se le pidió.
-- **Código 404**: No encontrado. No se pudo, malo buag.
+### Respuesta
+- **Código 200**: Success. Devuelve URL para hacer descarga del boletín.
+- **Código 404**: Error. Detailed error message here.
 
-(ahora viene el código de como funciona si lo falla o si ta' bien c:, pero no sé cómo meter código o dnd está jaja)
+
+```json
+{
+    "status": "success",
+    "documentUrl": "https://adobe.io/document_id/download"
+}
+
+
