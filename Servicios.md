@@ -1,1 +1,2 @@
-a
+# Inicio de sesión
+Un escenario identificado fue el inicio de sesión, el cual se llevará a cabo con ayuda de una API que permitirá que solo los administradores puedan hacer ingreso a la misma para tener permisos especiales dentro de la página.
