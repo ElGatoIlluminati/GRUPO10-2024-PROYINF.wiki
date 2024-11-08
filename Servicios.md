@@ -1,5 +1,5 @@
 # Documentación de la API:
-La API será utilizada para la creación de los boletines.
+La API "Document Generation API" de Adobe será utilizada para la creación de los boletines.
 
 ---
 
