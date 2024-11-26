@@ -8,7 +8,7 @@
 ## Objetivos como grupo
 _¿Fue un éxito el proyecto?_ Como grupo, creemos que pudimos haber hecho una página mucho más completa, con más funcionalidades y mejor diseño. Iniciamos bastante bien el proyecto, pero con el tiempo, cada vez nos encontramos con más carga académica y la poca experiencia en desarrollo web nos jugó en contra. Lamentablemente, no consideramos que el proyecto haya sido un éxito.
 
-# Principales puntos a considerar en el desarrollo del proyecto:
+### Principales puntos a considerar en el desarrollo del proyecto:
 * La nula retroalimentación del cliente nos afectó, ya que existían dudas sobre si había funcionalidades que debían estar. No sabíamos si íbamos por buen camino.
 * El proceso de aprendizaje fue muy grande. Ningún integrante del grupo había trabajado nunca con ningún software que fue requerido implementar en la página, y el aprendizaje fue muy lento.
 * La organización como grupo fue complicada. Las juntas fueron difíciles de coordinar, ya que como alumnos todos estábamos constantemente ocupados.
